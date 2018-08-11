@@ -13,8 +13,12 @@ Address $5E1 is used to turn the ACIA input filter on and off.  The default is 1
 There are some useful(ish) addresses to call which have been vectored to keep the calling address constant.
 
 $FFD0 ANSI_init_vec. Initialises the ANSI Video card.
+
 $FFD2 ANSI_write. Write's to the ANSI Video card whatever is in the accumulator.
+
 $FFD5 TPB_INIT. Initialises the Tower Peripheral Bus card.
+
 $FFD8 TPB_LPT_write. Write's to the Centronics port whatever is in the accumulator.
+
 
 This list will grow but I have no plans to move the table any time soon as this would break any code written to take advantage of it.
