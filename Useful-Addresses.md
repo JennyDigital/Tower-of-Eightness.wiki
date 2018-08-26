@@ -27,7 +27,7 @@ $FFD6 TPB_INIT. Initialises the Tower Peripheral Bus card.
 
 $FFD9 TPB_LPT_write. Write's to the Centronics port whatever is in the accumulator.
 
-$FFDC TPB_tx_byte. Write a byte to the TPB bus. (Very low level at present)
+$FFDC TPB_tx_byte. Write the byte in the accumulator to the TPB bus. (Very low level at present)
 
 $FFDF TPB_tx_block. Write a block of bytes to the TPB bus.
 
