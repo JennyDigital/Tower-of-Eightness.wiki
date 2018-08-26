@@ -10,15 +10,26 @@ It should be noted that any of these outputs being stalled will stall the ToE, a
 
 Address $5E1 is used to turn the ACIA input filter on and off.  The default is 1. This filters out line feeds so as not to confuse the ToE when loading ASCII BASIC listings via the ACIA.
 
+Address $5F8 holds a 1 byte length of the block size.
+
+Address $5F9, is the low byte of the block start address.
+
+Address $5FA, is the high byte of the block start address.
+
+
 There are some useful(ish) addresses to call which have been vectored to keep the calling address constant.
 
 $FFD0 ANSI_init_vec. Initialises the ANSI Video card.
 
-$FFD2 ANSI_write. Write's to the ANSI Video card whatever is in the accumulator.
+$FFD3 ANSI_write. Write's to the ANSI Video card whatever is in the accumulator.
 
-$FFD5 TPB_INIT. Initialises the Tower Peripheral Bus card.
+$FFD6 TPB_INIT. Initialises the Tower Peripheral Bus card.
 
-$FFD8 TPB_LPT_write. Write's to the Centronics port whatever is in the accumulator.
+$FFD9 TPB_LPT_write. Write's to the Centronics port whatever is in the accumulator.
+
+$FFDC TPB_tx_byte. Write a byte to the TPB bus. (Very low level at present)
+
+$FFDF TPB_tx_block. Write a block of bytes to the TPB bus.
 
 
 This list will grow but I have no plans to move the table any time soon as this would break any code written to take advantage of it.
