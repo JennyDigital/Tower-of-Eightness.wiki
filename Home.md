@@ -16,6 +16,8 @@ Optionally, you might want to add other functions, some of which are already add
   
 Build instructions will be added as I get to grips with using the GitHub wiki, but you should pay attention to the file ToE_Mon.asm as the default output device is the ANSI video card.  Not everyone will want to start with the ANSI video card and many will want to save and load simple listings over the terminal.  One other thing. After making a couple of 65C51 serial cards it became apparent that the W65C51 has a serious hardware bug where the TxE bit is stuck on so if you use that version you'll need to add a delay to make the system wait before writing the next character.  This bug and other design choices with the 65x51 ACIA have spurred me to start developing a serial card based around the SCC2691 UART chip from Philips.
 
+An important download is required if you want to make the ANSI video card.  You'll need at the very least the HEX file from Grant Searle's website.  His current web address is http://searle.hostei.com/grant/ and he has a good selection of other projects worth checking out too.
+
 ## The needed backplane
 ![](https://github.com/DigitalDunc/Tower-of-Eightness/wiki/Images/Backplane.jpg)
 
