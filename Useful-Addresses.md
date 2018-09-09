@@ -37,5 +37,7 @@ $FFE5 TPB_rx_byte_vec. Reads a byte from the TPB.
 
 $FFE8 TPB_rx_block_vec. Reads a block of bytes from the TPB to the specified address.
 
+$FFFB TPB_Dev_presence_vec. Checks for the presence of a given device ID specified in A and valid replies are indicated by a set Carry bit on return.
+
 
 This list will grow but I have no plans to move the table any time soon as this would break any code written to take advantage of it.
