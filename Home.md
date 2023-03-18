@@ -2,7 +2,7 @@
 
 If you use this repository you'll be able to build a Tower of Eightness. A W65C02 computer something like this:
 
-![](https://github.com/DigitalDunc/Tower-of-Eightness/wiki/Images/ToE-IntroPic.jpg)
+![](https://github.com/JennyDigital/Tower-of-Eightness/wiki/Images/ToE-IntroPic.jpg)
 
 I've had it playing primitive games, music (I'm not going to subject you to _my_ musical talents though), controlling a turtle, printing fractals, calculating and printing tables, transmitting morse code and many other things.  I've enjoyed and will continue to enjoy messing with it for some time and will keep you all updated here.
 
@@ -19,5 +19,5 @@ Build instructions will be added as I get to grips with using the GitHub wiki, b
 An important download is required if you want to make the ANSI video card.  You'll need at the very least the HEX file from Grant Searle's website.  His current web address is http://searle.hostei.com/grant/ and he has a good selection of other projects worth checking out too.
 
 ## The needed backplane
-![](https://github.com/DigitalDunc/Tower-of-Eightness/wiki/Images/Backplane.jpg)
+![](https://github.com/JennyDigital/Tower-of-Eightness/wiki/Images/Backplane.jpg)
 
