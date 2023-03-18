@@ -8,9 +8,12 @@ I've had it playing primitive games, music (I'm not going to subject you to _my_
 
 Now, the system is based on a backplane card with a small amount of logic on board.  You will need a few of the cards to get up and running.  
 
-1. CPU Card
+1. CPU Card (If not using the new 8 slot with CPU backplane V3.1
 2. Memory Card
-3. Serial Card  
+3. Serial Card (The Dual ACIA one is best)
+4. The GPIO card is recommended if you want to play like Arduino or use the tape and joystick interface.
+5. Recommended but not strictly necessary is the ANSI video card.  With this you can even draw primitive graphics.
+
   
 Optionally, you might want to add other functions, some of which are already added to the repo. These other cards add ANSI text with limited graphics, sound output, Centronics printer support & Tower Peripheral Bus support (later) and two whole ports of GPIO based on the BBC Micro's user port per IO card. There is a work in progress of a video card based around the TMS9929 video display processor, as found in the PAL versions of the MSX.  
   
@@ -20,4 +23,8 @@ An important download is required if you want to make the ANSI video card.  You'
 
 ## The needed backplane
 ![](https://github.com/JennyDigital/Tower-of-Eightness/wiki/Images/Backplane.jpg)
+
+## The Joystick and tape interface.
+
+![](https://github.com/JennyDigital/Tower-of-Eightness/wiki/Images/TapeIF.jpg)
 
