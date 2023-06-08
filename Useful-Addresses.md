@@ -11,5 +11,13 @@ It should be noted that any of these outputs being stalled will stall the ToE, a
 
 Address $5E1 is used to turn the ACIA input filter on and off.  The default is 1. This filters out line feeds so as not to confuse the ToE when loading ASCII BASIC listings via the ACIA.
 
+Address $5E2 selects _one_ input stream. Bit 0 is ACIA1, and Bit 3 is ACIA2.
 
-The remaining addresses of interest have now been moved into the partially written PDF manual.
+Address $948 (V_TAPE_Config)
+
+* Bit 0, defaults to 1 and permits BASIC files with a ! at the start of their names to autorun on load.
+* Bit 1, defaults to 1 and permits binary files with a ! at the start to execute from their start address.
+
+
+
+The remaining addresses of interest have now been moved into the partially written Tower of Eightness.pdf manual.
